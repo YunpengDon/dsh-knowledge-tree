@@ -2,6 +2,14 @@
 
 本项目的所有重要变更都记录在这里。
 
+## 1.1.2
+
+适配 DSH `0.3.0-rc.4`，本插件代码无需改动。
+
+- `peerDependencies` / `devDependencies` 抬到 `^0.3.0-rc.4`，`@deepseek-ai/cordis` 抬到 `^4.2.1`；`engines.node` 跟随 DSH 抬到 `^24.22.3 || >=26.13.1`。不抬 peer 范围时，DSH `0.3.0-rc.4` 的版本校验会跳过本插件。
+- 核对了用到的 DSH 类型面（`ToolDefinition` / `ctx.fs` / `ctx.sandboxPolicy.resolve`），签名未变；并用 `0.3.0-rc.4` 的类型重新编译通过。
+- `pnpm test` 32 项全过；在 `0.3.0-rc.4` 上 `--dump-config` 与起服务实测，插件成功加载、不再有兼容性告警。
+
 ## 1.1.1
 
 适配 DSH `0.2.2-rc.1`，本插件代码无需改动。
