@@ -2,6 +2,15 @@
 
 本项目的所有重要变更都记录在这里。
 
+## 1.1.3
+
+适配 DSH `0.4.0-rc.1`，本插件代码无需改动。
+
+- `peerDependencies` / `devDependencies` 抬到 `^0.4.0-rc.1`，`@deepseek-ai/cordis` 抬到 `^4.3.0`。不抬 peer 范围时，DSH `0.4.0-rc.1` 的版本校验会跳过本插件。
+- 核对了用到的 DSH 类型面（`ToolDefinition` / `ctx.fs` / `ctx.sandboxPolicy.resolve` / `SessionHeader.cwd`），签名未变；并用 `0.4.0-rc.1` 的类型重新编译通过。
+- `pnpm test` 通过；在 `0.4.0-rc.1` 上 `--dump-config` 不再跳过本插件。
+- 新增中英文插件展示信息（`locale/zh.json`、`locale/en.json`），在插件管理页显示更易懂的「知识树」名称与说明。
+
 ## 1.1.2
 
 适配 DSH `0.3.0-rc.4`，本插件代码无需改动。
